@@ -1,9 +1,9 @@
 # Privacy Policy: Video Link Catcher
 
-_Last updated: December 19, 2026._
+_Last updated: December 26, 2026._
 
 ## What the extension does with your data
-- **Web page content and URLs.** To find videos, the extension reads the addresses of media requests and the video elements on pages you visit. This is processed **locally in your browser**. It is not sent to the developer or to any analytics service, and the list is cleared when you navigate away or close the tab.
+- **Web page content and URLs.** To find videos, the extension reads the addresses of media requests and the video elements on pages you visit. When you press "Catch video links", it also looks for video addresses in the page's code and in the list of files the page loaded, and may request a few of those addresses again from the same site to check whether they are video playlists. This is processed **locally in your browser**. It is not sent to the developer or to any analytics service, and the list is cleared when you navigate away or close the tab.
 - **Settings and usage counter.** Your preferences, the timestamps of recent downloads (for the 5-per-12-hours free limit) and your license key are stored locally in Chrome's extension storage.
 - **Downloads.** Video files are fetched directly from the site hosting them to your computer. They do not pass through any server of ours.
 
